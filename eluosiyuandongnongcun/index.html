@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>俄罗斯远东农村美女_远东乡村生活纪实_俄罗斯姑娘自然风貌</title>
+<meta name="description" content="走近俄罗斯远东农村美女的真实日常，记录远东乡村姑娘的生活起居、劳作习俗、自然风貌与人文故事，呈现原生态的远东田园之美。">
+<meta name="keywords" content="俄罗斯远东农村美女,远东乡村生活,俄罗斯姑娘,远东田园风光">
+<meta name="theme-color" content="#2f4f6f">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#2f4f6f;
+  --brand-dark:#1e3550;
+  --accent:#c2703d;
+  --accent-soft:#e8a97a;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ink:#1c2b3a;
+  --ink-soft:#4a5d70;
+  --line:#dbe4ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,53,80,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(47,79,111,.96);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-size:1.22rem;font-weight:700;letter-spacing:1px;color:#fff;display:flex;align-items:center;gap:.5rem}
+.logo span{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent-soft)}
+.nav{display:flex;gap:1.4rem;align-items:center}
+.nav a{font-size:.94rem;color:#e6eef5;padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s}
+.nav a:hover,.nav a:focus-visible{color:#fff;border-bottom-color:var(--accent-soft);outline:none}
+.nav-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:1rem;cursor:pointer}
+.nav-toggle:focus-visible{outline:2px solid var(--accent-soft)}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img{width:100%;height:clamp(340px,52vw,520px);object-fit:cover;filter:brightness(.62)}
+.hero-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1rem}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.7rem);max-width:16em}
+.hero p{max-width:34em;font-size:clamp(.92rem,1.4vw,1.05rem);color:#e8eef4}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+.tag{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.25rem .75rem;border-radius:999px;font-size:.8rem}
+.hero-btn{margin-top:.8rem;display:inline-block;background:var(--accent);color:#fff;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;transition:.25s;border:none;cursor:pointer}
+.hero-btn:hover{background:#a95a2b;transform:translateY(-2px)}
+.hero-btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:42em;margin-bottom:1.9rem}
+.eyebrow{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.5vw,1.9rem);margin:.35rem 0 .5rem;color:var(--brand-dark)}
+.section-head p{color:var(--ink-soft);font-size:.95rem}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.intro-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.intro-text p{margin-bottom:1rem;color:var(--ink-soft)}
+.intro-text strong{color:var(--brand)}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(30,53,80,.14)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.04rem;color:var(--brand-dark)}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{font-size:.78rem;color:var(--accent);font-weight:600}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.22s}
+.chip:hover{border-color:var(--accent-soft);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* story list */
+.story-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.8rem}
+.story-main{background:#fff;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.story-main h3{color:var(--brand-dark);margin-bottom:.7rem;font-size:1.2rem}
+.story-main p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.85rem}
+.story-side{display:flex;flex-direction:column;gap:1rem}
+.side-box{background:#fff;border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.side-box h4{font-size:.98rem;color:var(--brand);margin-bottom:.55rem}
+.side-box li{font-size:.86rem;color:var(--ink-soft);padding:.32rem 0;border-bottom:1px dashed var(--line)}
+.side-box li:last-child{border-bottom:none}
+
+/* stats */
+.stats{background:var(--brand);color:#fff;border-radius:var(--radius);padding:2.2rem 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats .num{font-size:clamp(1.4rem,3vw,2rem);font-weight:700;color:var(--accent-soft)}
+.stats .label{font-size:.85rem;color:#dbe7f1;margin-top:.2rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.gallery figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.gallery img{aspect-ratio:1/1;object-fit:cover;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:.55rem .7rem;font-size:.76rem;color:#fff;background:linear-gradient(transparent,rgba(20,35,52,.85))}
+
+/* faq */
+.faq-item{background:#fff;border-radius:12px;box-shadow:var(--shadow);margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .icon{color:var(--accent);transition:transform .28s;font-weight:700}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:300px}
+
+/* action bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{border:none;cursor:pointer;font-size:.88rem;padding:.55rem 1.15rem;border-radius:999px;transition:.22s;background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,80px);background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.35s;z-index:99}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* back to top */
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.to-top:focus-visible{outline:3px solid var(--accent-soft)}
+
+/* footer */
+footer{background:var(--brand-dark);color:#c9d8e6;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer p,footer li{font-size:.85rem;line-height:1.9}
+footer a:hover{color:var(--accent-soft)}
+.copy{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;text-align:center;font-size:.8rem;color:#8fa7bd}
+
+@media (max-width:1024px){
+  .intro-grid{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{position:absolute;top:66px;left:0;right:0;background:var(--brand-dark);flex-direction:column;align-items:flex-start;gap:0;padding:0 1rem;max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .nav.open{max-height:340px;padding:.6rem 1rem 1rem}
+  .nav a{width:100%;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-toggle{display:block}
+  .grid-cards{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero img{height:clamp(320px,70vw,420px)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo"><span></span>俄罗斯远东农村美女</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">风土概览</a>
+      <a href="#life">乡村日常</a>
+      <a href="#portrait">人物图鉴</a>
+      <a href="#story">田野故事</a>
+      <a href="#faq">常见问答</a>
+      <a href="#footer">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="首页大图">
+    <img src="https://picsum.photos/id/1043/1600/900" alt="俄罗斯远东农村美女在木屋前望向远处森林，展现远东乡村姑娘的自然面貌">
+    <div class="hero-text container">
+      <h1>俄罗斯远东农村美女：黑土地上的自然与从容</h1>
+      <p>从阿穆尔河畔到锡霍特山脚，远东乡村的姑娘们在晨雾与白桦林之间生活、劳作与成长。这里记录的是她们真实可感的日常，以及那片广袤土地赠予的安静与坚韧。</p>
+      <div class="tag-row">
+        <span class="tag">远东乡村</span>
+        <span class="tag">田园生活</span>
+        <span class="tag">自然风貌</span>
+        <span class="tag">人文纪实</span>
+      </div>
+      <a href="#life" class="hero-btn">走进乡村日常</a>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Landscape · 风土</div>
+        <h2>远东乡村的气质，从土地开始</h2>
+        <p>俄罗斯远东地区森林覆盖辽阔，四季分明，村庄多沿河而建。俄罗斯远东农村美女身上那种安静而有力量的气质，与这里的自然环境紧密相连。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p><strong>俄罗斯远东农村</strong>指的是从外贝加尔以东、直到太平洋沿岸的广大乡村地带。这里冬季漫长，夏季短暂而明亮，村庄大多靠近河流、铁路或林场，人口不多却邻里熟悉。房屋多为木结构，院子里种着马铃薯、黄瓜和浆果，屋后就是成片的白桦与落叶松。</p>
+          <p>在这样的环境里长大的<strong>俄罗斯远东农村美女</strong>，往往带着一种不加修饰的自然感。她们习惯清晨起床打理菜园，也习惯在漫长冬夜围坐灯下做手工。面孔被寒风吹得红润，性格直率而温和，说话不绕弯，待人热络。</p>
+          <p>很多外来者第一次到访远东村庄，最先注意到的就是当地姑娘的从容。<strong>俄罗斯姑娘</strong>在田间劳作时穿简单的外套和胶靴，节日时换上绣花衬衫与长裙，两种状态之间的切换毫不费力。这种朴素与讲究并存的生活美学，正是远东乡村最有吸引力的部分。</p>
+          <p>本篇内容围绕<strong>远东田园风光</strong>与乡村人物展开，用纪实的视角记录当地女性的生活节奏、饮食习惯、节庆传统与手工技艺，帮助读者理解这片土地上人与自然的相处方式。</p>
+        </div>
+        <img src="https://picsum.photos/id/1018/800/600" alt="俄罗斯远东乡村木屋旁的白桦林与草地，呈现远东田园风光">
+      </div>
+    </div>
+  </section>
+
+  <section id="life" style="background:#eef3f8">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Daily · 日常</div>
+        <h2>乡村日常：一天从清晨的院子开始</h2>
+        <p>远东村庄的生活节奏由光线和季节决定。以下是当地姑娘们最常出现的生活场景，也是理解俄罗斯远东农村美女生活方式的几个切面。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://picsum.photos/id/1080/600/380" alt="远东乡村姑娘在自家菜园里采摘蔬菜，背景是木栅栏">
+          <div class="card-body">
+            <div class="card-meta">晨间 · 菜园</div>
+            <h3>晨光里的菜园</h3>
+            <p>天刚亮，院子里的露水还没干。当地姑娘会先去菜园查看马铃薯和黄瓜的长势，顺手摘一把黑加仑。远东夏季日照长，作物生长快，小菜园几乎能满足一家人的日常所需。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/1074/600/380" alt="俄罗斯远东农村美女在厨房里制作传统果酱与腌菜">
+          <div class="card-body">
+            <div class="card-meta">午间 · 灶台</div>
+            <h3>灶台旁的果酱罐</h3>
+            <p>夏季浆果丰收时，家家户户开始熬果酱、腌黄瓜、晒蘑菇。玻璃罐在木架上排成一列，颜色深浅不一。这些储备是漫长冬季里最踏实的味道，也是母女之间代代相传的手艺。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/1039/600/380" alt="远东乡村傍晚，姑娘们沿着河边小路散步，远处是森林">
+          <div class="card-body">
+            <div class="card-meta">傍晚 · 河畔</div>
+            <h3>河畔的散步时光</h3>
+            <p>傍晚收工后，村中的年轻人常沿着河边小路走一走。夏季白昼很长，河面泛着暖光，远处传来手风琴声。这样的散步，是远东乡村生活里最平常也最温柔的一段。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="portrait">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Portrait · 人物</div>
+        <h2>人物图鉴：不同季节里的远东姑娘</h2>
+        <p>点击标签筛选不同场景下的人物记录，了解俄罗斯远东农村美女在春夏秋冬的不同样貌。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="人物场景筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="spring" aria-pressed="false">春季</button>
+        <button class="chip" data-filter="summer" aria-pressed="false">夏季</button>
+        <button class="chip" data-filter="autumn" aria-pressed="false">秋季</button>
+        <button class="chip" data-filter="winter" aria-pressed="false">冬季</button>
+      </div>
+      <div class="gallery" id="portraitGrid">
+        <figure data-cat="spring">
+          <img src="https://picsum.photos/id/1027/500/500" alt="俄罗斯远东农村美女春季在解冻的河谷边采野菜">
+          <figcaption>春季 · 河谷采野菜</figcaption>
+        </figure>
+        <figure data-cat="spring">
+          <img src="https://picsum.photos/id/64/500/500" alt="远东乡村姑娘在春日菜园翻土，准备播种">
+          <figcaption>春季 · 翻土播種</figcaption>
+        </figure>
+        <figure data-cat="summer">
+          <img src="https://picsum.photos/id/338/500/500" alt="夏季远东乡村姑娘在白桦林间晾晒衣物">
+          <figcaption>夏季 · 林间晾晒</figcaption>
+        </figure>
+        <figure data-cat="summer">
+          <img src="https://picsum.photos/id/1025/500/500" alt="俄罗斯远东农村美女夏日与家人在河边野餐">
+          <figcaption>夏季 · 河畔野餐</figcaption>
+        </figure>
+        <figure data-cat="autumn">
+          <img src="https://picsum.photos/id/1068/500/500" alt="秋季远东乡村姑娘采摘蘑菇背篓走在林边小路">
+          <figcaption>秋季 · 林边采蘑菇</figcaption>
+        </figure>
+        <figure data-cat="autumn">
+          <img src="https://picsum.photos/id/1035/500/500" alt="俄罗斯远东农村美女在秋天整理柴火堆准备过冬">
+          <figcaption>秋季 · 备柴过冬</figcaption>
+        </figure>
+        <figure data-cat="winter">
+          <img src="https://picsum.photos/id/1010/500/500" alt="冬季俄罗斯远东农村美女穿着厚外套走在雪后村道上">
+          <figcaption>冬季 · 雪后村道</figcaption>
+        </figure>
+        <figure data-cat="winter">
+          <img src="https://picsum.photos/id/1051/500/500" alt="远东乡村姑娘在冬夜里于窗边做手工刺绣">
+          <figcaption>冬季 · 窗边刺绣</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="数据概览">
+    <div class="container">
+      <div class="stats">
+        <div><div class="num">620万+</div><div class="label">远东地区面积（平方公里）</div></div>
+        <div><div class="num">4季</div><div class="label">乡村生活节律</div></div>
+        <div><div class="num">20+</div><div class="label">记录的传统手艺</div></div>
+        <div><div class="num">8个</div><div class="label">走访的典型村落</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" style="background:#eef3f8">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Story · 田野</div>
+        <h2>田野故事：一个远东村庄的四季</h2>
+        <p>以阿穆尔河沿岸一处普通村庄为线索，记录俄罗斯远东农村美女与家人在一年中的生活片段。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-main">
+          <h3>从解冻的河面到第一场雪</h3>
+          <p>四月初，阿穆尔河的冰面开始出现裂纹，村庄里的姑娘们会结伴去河边看开河。这是远东乡村一年中很有仪式感的时刻，人们相信河水解冻意味着新一轮耕作开始。院子里的积雪融化后，先露出来的是去年秋天翻好的黑土。</p>
+          <p>夏天是最忙也最明亮的季节。日照时间长得让人觉得一天可以做很多事：清早浇菜，上午去林边采野果，下午晾晒干草，傍晚和邻居在门口聊天。俄罗斯远东农村美女在这样的季节里显得格外有精神，皮肤晒成健康的小麦色，笑声也传得远。</p>
+          <p>秋天的节奏慢下来，但并不轻松。腌菜、晒蘑菇、劈柴、缝补冬衣，一件件都要在降温前完成。九月的远东森林色彩浓烈，落叶松变成金黄，姑娘们背着篮子进林，一天的收获可能就是一筐松茸或红莓。</p>
+          <p>冬季村庄安静得能听见雪落的声音。屋子里炉火整夜不熄，桌上是自家做的果酱和面包。许多远东姑娘在这个季节做手工，刺绣、编织、木刻，把漫长的夜变成一件件可以拿在手里的作品。</p>
+          <p>这样的一年又一年，塑造了当地女性对生活的耐心。<strong>远东乡村生活</strong>没有太多戏剧性，却有一种稳定的温度，让到访者不自觉地放慢脚步。</p>
+          <div class="action-bar">
+            <button class="btn" id="likeBtn" aria-pressed="false">👍 喜欢这篇故事 <span id="likeCount">128</span></button>
+            <button class="btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="btn" id="copyBtn">复制链接</button>
+            <button class="btn" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+        <aside class="story-side">
+          <div class="side-box">
+            <h4>四季关键词</h4>
+            <ul>
+              <li>春 · 开河、采野菜、翻土</li>
+              <li>夏 · 浇菜、采浆果、晾干草</li>
+              <li>秋 · 腌菜、采蘑菇、备柴</li>
+              <li>冬 · 手工、炉火、邻里串门</li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <h4>饮食小记</h4>
+            <ul>
+              <li>黑麦面包配自制果酱</li>
+              <li>腌黄瓜与盐渍蘑菇</li>
+              <li>野莓茶与蜂蜜</li>
+              <li>土豆炖菜与河鱼汤</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ · 问答</div>
+        <h2>关于远东乡村的常见问答</h2>
+        <p>整理读者最常提出的问题，帮助更全面地了解俄罗斯远东农村美女与当地生活。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">远东乡村的姑娘日常都做些什么？<span class="icon">+</span></button>
+          <div class="faq-a"><p>大多数人的一天围绕家庭与院子展开：打理菜园、准备三餐、照顾牲畜、缝补衣物，闲时采野果、做手工或与邻居串门。夏季农忙，冬季则以室内手工和社区活动为主。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">俄罗斯远东农村美女的穿着有什么特点？<span class="icon">+</span></button>
+          <div class="faq-a"><p>平日里以实用为主，外套、胶靴、头巾是常见搭配；节日时会换上带刺绣的衬衫和长裙，佩戴手工饰品。整体风格朴素但讲究细节，颜色偏沉稳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">当地有哪些值得了解的传统手艺？<span class="icon">+</span></button>
+          <div class="faq-a"><p>刺绣、编织、木刻、果酱与腌菜制作都是常见的家庭手艺。许多技艺由母亲传给女儿，在漫长冬季里成为重要的生活内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">远东田园风光适合什么季节前往了解？<span class="icon">+</span></button>
+          <div class="faq-a"><p>六月至九月气候相对温和，森林与河流景色最好；喜欢雪景的读者可以选择冬季，感受村庄安静的一面。不同季节呈现的远东乡村气质各不相同。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>俄罗斯远东农村美女</h4>
+        <p>本站以纪实视角记录俄罗斯远东乡村女性的生活日常、传统手艺与自然风貌，呈现远东田园风光背后真实可感的人文温度。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">风土概览</a></li>
+          <li><a href="#life">乡村日常</a></li>
+          <li><a href="#portrait">人物图鉴</a></li>
+          <li><a href="#story">田野故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li>远东乡村生活</li>
+          <li>俄罗斯姑娘</li>
+          <li>远东田园风光</li>
+          <li>传统手艺记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 俄罗斯远东农村美女 · 乡村人文纪实 · 内容仅作文化介绍</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var filterBar=document.getElementById('filterBar');
+  var grid=document.getElementById('portraitGrid');
+  filterBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    var f=btn.getAttribute('data-filter');
+    grid.querySelectorAll('figure').forEach(function(fig){
+      var show=(f==='all'||fig.getAttribute('data-cat')===f);
+      fig.style.display=show?'':'none';
+    });
+  });
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var active=likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed',active?'true':'false');
+    likeCount.textContent=active?129:128;
+    likeBtn.firstChild.textContent=active?'👍 已喜欢 ':'👍 喜欢这篇故事 ';
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var active=favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed',active?'true':'false');
+    favBtn.textContent=active?'★ 已收藏':'☆ 收藏';
+    showToast(active?'已加入收藏':'已取消收藏');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(t);
+    }
+  });
+
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    showToast('点击浏览器分享按钮，把远东乡村故事分享给朋友');
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"俄罗斯远东农村美女",
+  "url":"https://example.com/",
+  "description":"走近俄罗斯远东农村美女的真实日常，记录远东乡村姑娘的生活起居、劳作习俗、自然风貌与人文故事。",
+  "inLanguage":"zh-CN",
+  "about":{
+    "@type":"Thing",
+    "name":"俄罗斯远东农村乡村生活与女性风貌"
+  }
+}
+</script>
+</body>
+</html>
